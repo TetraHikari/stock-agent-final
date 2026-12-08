@@ -11,6 +11,7 @@ run in this report (the midterm runs used the same weights on a self-hosted 16k 
 | Test set | 16 queries: the 5 midterm queries word for word + 11 new ones, ground truth computed from the data |
 | Protocol | every configuration x every query x **3 trials**, temperature 0, graded automatically (`agent/queries.py`) |
 | Raw data | `results/runs_*.jsonl` (every run with its full trace), `results/metrics_*.md` |
+| Repository | https://github.com/TetraHikari/stock-agent-final (this report is `stock_agent_final/REPORT.md`) |
 
 ---
 
@@ -444,9 +445,10 @@ formatter hides (volume, correlation), and advice-style questions ("which is the
 ## Appendix: running it
 
 ```bash
-cd agentic_ai && python -m venv .venv && source .venv/bin/activate
-pip install openai sentence-transformers pandas numpy python-dotenv jupyter
-# agentic_ai/.env must contain ORION_API_KEY=...
+git clone https://github.com/TetraHikari/stock-agent-final && cd stock-agent-final
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env              # then set ORION_API_KEY=... in .env (repo root)
 cd stock_agent_final
 python demo.py                                    # interactive, engineered agent (:naive :compare :16k :262k :quit)
 python demo.py --compare --context-limit 16384 "Rank all eight stocks by their Q3 2025 return ..."
