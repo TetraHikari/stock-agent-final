@@ -1,0 +1,121 @@
+[
+  {
+    "id": 0,
+    "date": "2025-07-15",
+    "ticker": "JPM",
+    "headline": "JPMorgan beats Q2 estimates on trading revenue",
+    "body": "JPMorgan Chase reported second-quarter earnings above analyst expectations, driven by a jump in markets revenue as volatility boosted trading desks. Net interest income guidance was held steady. Shares rose about 2% on the day."
+  },
+  {
+    "id": 1,
+    "date": "2025-07-30",
+    "ticker": "MSFT",
+    "headline": "Microsoft Azure growth accelerates in fiscal Q4",
+    "body": "Microsoft said Azure cloud revenue grew 39% year over year, ahead of forecasts, as AI workloads ramped. The company raised its capital expenditure plans. The stock gained nearly 4% in the next session."
+  },
+  {
+    "id": 2,
+    "date": "2025-07-30",
+    "ticker": "META",
+    "headline": "Meta posts strong ad revenue, lifts guidance",
+    "body": "Meta Platforms reported advertising revenue well above consensus and guided third-quarter sales higher. Investors cheered AI-driven ad targeting improvements, sending shares up more than 11% the following day."
+  },
+  {
+    "id": 3,
+    "date": "2025-07-31",
+    "ticker": "AMZN",
+    "headline": "Amazon shares slide as AWS growth trails rivals",
+    "body": "Amazon reported revenue ahead of estimates, but AWS growth of 17.5% lagged Microsoft Azure and Google Cloud. Operating income guidance disappointed. Shares fell about 8% on August 1."
+  },
+  {
+    "id": 4,
+    "date": "2025-07-31",
+    "ticker": "AAPL",
+    "headline": "Apple flags tariff costs despite iPhone beat",
+    "body": "Apple beat on iPhone and services revenue, but warned that tariffs would add roughly $1.1 billion in costs next quarter. The stock dipped 2.5% the next day."
+  },
+  {
+    "id": 5,
+    "date": "2025-08-27",
+    "ticker": "NVDA",
+    "headline": "Nvidia tops estimates but data center revenue a touch light",
+    "body": "Nvidia reported record revenue and guided above consensus, yet data center sales came in slightly below the most bullish estimates and no H20 China sales were included in guidance. Shares fell about 3% on August 28."
+  },
+  {
+    "id": 6,
+    "date": "2025-09-09",
+    "ticker": "AAPL",
+    "headline": "Apple unveils iPhone 17 lineup; reaction muted",
+    "body": "At its September event Apple introduced the iPhone 17, an ultra-thin iPhone Air, and new Watch models. Analysts called the upgrades incremental and pricing was unchanged. Shares dropped 3.2% the next day and stayed weak through month end."
+  },
+  {
+    "id": 7,
+    "date": "2025-09-10",
+    "ticker": "XOM",
+    "headline": "Oil falls as OPEC+ signals more supply",
+    "body": "Crude prices slid after OPEC+ signaled further production increases, pressuring energy stocks. Exxon Mobil fell 2.7% and energy was the worst-performing sector in September."
+  },
+  {
+    "id": 8,
+    "date": "2025-09-17",
+    "ticker": "MACRO",
+    "headline": "Fed cuts rates by 25 basis points",
+    "body": "The Federal Reserve lowered its benchmark rate by a quarter point to a 4.00%-4.25% range, its first cut of the year, and signaled two more cuts were possible in 2025. Bank stocks such as JPMorgan rose on steeper curve expectations."
+  },
+  {
+    "id": 9,
+    "date": "2025-09-17",
+    "ticker": "NVDA",
+    "headline": "China tells firms to stop buying Nvidia AI chips",
+    "body": "Reports said Chinese regulators instructed major tech companies to halt purchases of Nvidia's RTX Pro 6000D chips. Nvidia shares fell 4.6% as investors weighed lost China revenue."
+  },
+  {
+    "id": 10,
+    "date": "2025-10-02",
+    "ticker": "TSLA",
+    "headline": "Tesla reports record Q3 deliveries",
+    "body": "Tesla delivered about 497,000 vehicles in the third quarter, a record, as buyers rushed to use expiring U.S. EV tax credits. The figure beat estimates of roughly 443,000, and shares jumped 5.4%."
+  },
+  {
+    "id": 11,
+    "date": "2025-10-14",
+    "ticker": "JPM",
+    "headline": "JPMorgan Q3 profit rises; credit card charge-offs tick up",
+    "body": "JPMorgan reported higher third-quarter profit, but CEO commentary about credit 'cockroaches' and slightly higher card charge-offs weighed on sentiment. Shares fell 1.9%."
+  },
+  {
+    "id": 12,
+    "date": "2025-10-22",
+    "ticker": "TSLA",
+    "headline": "Tesla Q3 earnings miss as margins compress",
+    "body": "Tesla posted third-quarter earnings below expectations as price cuts and higher operating costs squeezed margins. Revenue beat thanks to record deliveries. Shares fell 6.1% on October 23."
+  },
+  {
+    "id": 13,
+    "date": "2025-10-29",
+    "ticker": "META",
+    "headline": "Meta stock tumbles on soaring capex outlook",
+    "body": "Meta beat revenue estimates but said capital expenditures would grow 'notably larger' in 2026 and booked a large one-time tax charge. Shares plunged 11.3% on October 30, the biggest drop since 2022."
+  },
+  {
+    "id": 14,
+    "date": "2025-10-29",
+    "ticker": "MSFT",
+    "headline": "Microsoft cloud strong, but capex spending spooks investors",
+    "body": "Microsoft reported Azure growth of 40%, but record quarterly capital spending of nearly $35 billion raised concerns about AI returns. Shares slipped 2.9% the next day."
+  },
+  {
+    "id": 15,
+    "date": "2025-10-30",
+    "ticker": "AMZN",
+    "headline": "AWS reaccelerates; Amazon stock surges",
+    "body": "Amazon Web Services growth reaccelerated to 20%, its fastest pace in nearly three years, beating forecasts. Amazon shares jumped 9.6% on October 31."
+  },
+  {
+    "id": 16,
+    "date": "2025-10-30",
+    "ticker": "AAPL",
+    "headline": "Apple guides holiday quarter growth of 10-12%",
+    "body": "Apple forecast December-quarter revenue growth of 10% to 12%, ahead of expectations, citing strong iPhone 17 demand. The stock was little changed after hours."
+  }
+]

@@ -1,0 +1,164 @@
+backend=orion model=Mango 1.5-9B
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 7002.52it/s]
+[1/96] naive            M1   t0 PASS                  tools= 1 tok=  2078 1.6s
+[2/96] naive            N2   t0 PASS                  tools= 0 tok=  1171 2.2s
+[3/96] naive            M3   t0 PASS                  tools= 4 tok= 13731 4.0s
+[4/96] naive            M5   t0 PASS                  tools=11 tok= 12420 8.6s
+[5/96] naive            N4   t0 PASS                  tools=17 tok= 31984 11.8s
+[6/96] naive            N6   t0 PASS                  tools= 4 tok=  8179 4.7s
+[7/96] naive            N7   t0 PASS                  tools= 2 tok=  5504 3.0s
+[8/96] naive            N8   t0 PASS                  tools=10 tok=  9719 5.0s
+[9/96] naive            N9   t0 PASS                  tools= 3 tok=  5242 4.5s
+[10/96] naive            N10  t0 PASS                  tools= 3 tok=  3672 2.7s
+[11/96] naive            N11  t0 FAIL bad_arguments    tools= 2 tok=  3429 3.1s
+[12/96] full             M1   t0 PASS                  tools= 1 tok=  3099 1.4s
+[13/96] full             M2   t0 PASS                  tools= 1 tok=  3316 2.0s
+[14/96] full             M3   t0 PASS                  tools= 3 tok=  5787 3.7s
+[15/96] full             M4   t0 PASS                  tools=16 tok= 16979 20.1s
+[16/96] naive            M4   t0 PASS                  tools=16 tok= 47148 73.7s
+[17/96] full             N1   t0 PASS                  tools= 1 tok=  3177 1.9s
+[18/96] full             N2   t0 PASS                  tools= 0 tok=  1617 1.8s
+[19/96] full             N3   t0 PASS                  tools= 1 tok=  5145 3.9s
+[20/96] full             N4   t0 PASS                  tools= 8 tok=  6178 6.3s
+[21/96] full             N5   t0 PASS                  tools=10 tok= 19665 10.0s
+[22/96] full             N6   t0 PASS                  tools= 3 tok=  8196 4.9s
+[23/96] full             N7   t0 PASS                  tools= 1 tok=  3547 2.5s
+[24/96] full             N8   t0 PASS                  tools= 2 tok=  5786 3.2s
+[25/96] full             N9   t0 PASS                  tools= 2 tok=  4292 4.3s
+[26/96] full             N10  t0 PASS                  tools= 3 tok=  8633 5.2s
+[27/96] full             N11  t0 PASS                  tools= 1 tok=  3405 2.6s
+[28/96] naive            M2   t0 FAIL crash            tools= 0 tok=     0 120.7s
+[29/96] naive            N1   t0 PASS                  tools= 1 tok=  2073 122.0s
+[30/96] naive            M1   t1 PASS                  tools= 1 tok=  2136 2.0s
+[31/96] naive            N3   t0 FAIL crash            tools= 1 tok=   996 121.2s
+[32/96] naive            M4   t1 PASS                  tools=16 tok= 61222 12.2s
+[33/96] naive            N1   t1 PASS                  tools= 1 tok=  2073 1.4s
+[34/96] naive            N2   t1 PASS                  tools= 0 tok=  1194 2.3s
+[35/96] naive            N3   t1 PASS                  tools= 2 tok= 10300 3.2s
+[36/96] naive            N4   t1 PASS                  tools=16 tok= 21667 10.3s
+[37/96] naive            M2   t1 FAIL bad_arguments    tools= 1 tok=  2132 62.2s
+[38/96] naive            N6   t1 PASS                  tools= 4 tok=  8126 4.5s
+[39/96] naive            N7   t1 PASS                  tools= 2 tok=  5526 3.1s
+[40/96] naive            N8   t1 PASS                  tools=10 tok=  9701 5.2s
+[41/96] naive            N9   t1 PASS                  tools= 3 tok=  5129 4.2s
+[42/96] naive            N10  t1 PASS                  tools= 3 tok=  3633 2.6s
+[43/96] naive            N11  t1 FAIL bad_arguments    tools= 2 tok=  3393 3.0s
+[44/96] naive            N5   t0 FAIL no_answer        tools= 9 tok= 94766 197.5s
+[45/96] full             M1   t1 PASS                  tools= 1 tok=  3098 1.5s
+[46/96] full             M2   t1 PASS                  tools= 1 tok=  3297 2.0s
+[47/96] full             M4   t1 PASS                  tools= 8 tok=  6077 5.9s
+[48/96] full             M5   t1 PASS                  tools=11 tok= 14927 9.6s
+[49/96] full             N1   t1 PASS                  tools= 1 tok=  3177 1.8s
+[50/96] full             N2   t1 PASS                  tools= 0 tok=  1617 1.9s
+[51/96] full             N3   t1 PASS                  tools= 1 tok=  5125 4.3s
+[52/96] full             N4   t1 PASS                  tools= 8 tok=  6224 6.5s
+[53/96] naive            M3   t1 PASS                  tools= 4 tok= 13788 124.1s
+[54/96] full             N5   t1 PASS                  tools=10 tok= 19551 9.9s
+[55/96] naive            M5   t1 FAIL crash            tools=10 tok=  3556 124.4s
+[56/96] full             N6   t1 PASS                  tools= 2 tok=  6020 4.0s
+[57/96] full             N7   t1 PASS                  tools= 1 tok=  3639 3.1s
+[58/96] full             N9   t1 PASS                  tools= 2 tok=  4286 4.4s
+[59/96] full             N10  t1 PASS                  tools= 3 tok=  8601 4.9s
+[60/96] naive            M1   t2 PASS                  tools= 1 tok=  2085 1.5s
+[61/96] naive            M2   t2 FAIL bad_arguments    tools= 3 tok=  4754 4.1s
+[62/96] naive            M3   t2 PASS                  tools= 5 tok= 20407 5.5s
+[63/96] full             M5   t0 PASS                  tools=11 tok= 14744 251.4s
+[64/96] naive            M5   t2 PASS                  tools=14 tok= 21448 9.4s
+[65/96] naive            N1   t2 PASS                  tools= 1 tok=  2073 1.5s
+[66/96] naive            N2   t2 PASS                  tools= 0 tok=  1199 2.5s
+[67/96] naive            N3   t2 PASS                  tools= 2 tok= 10195 3.1s
+[68/96] naive            N4   t2 PASS                  tools=16 tok= 21666 11.0s
+[69/96] naive            N5   t1 PASS                  tools= 9 tok= 93404 194.8s
+[70/96] naive            N6   t2 PASS                  tools= 4 tok=  6658 5.1s
+[71/96] naive            N5   t2 FAIL no_answer        tools= 9 tok= 62207 22.1s
+[72/96] full             N8   t1 PASS                  tools= 2 tok=  5695 123.1s
+[73/96] naive            N8   t2 PASS                  tools=10 tok=  9710 5.3s
+[74/96] naive            N9   t2 PASS                  tools= 3 tok=  5135 4.2s
+[75/96] full             N11  t1 PASS                  tools= 1 tok=  3408 122.8s
+[76/96] full             M1   t2 PASS                  tools= 1 tok=  3103 1.5s
+[77/96] naive            N11  t2 FAIL bad_arguments    tools= 2 tok=  3484 3.6s
+[78/96] full             M3   t2 PASS                  tools= 3 tok=  5712 3.4s
+[79/96] full             M4   t2 PASS                  tools= 8 tok=  6047 5.8s
+[80/96] full             M3   t1 PASS                  tools= 3 tok=  8276 186.3s
+[81/96] full             M5   t2 PASS                  tools=11 tok= 14848 10.0s
+[82/96] full             N2   t2 PASS                  tools= 0 tok=  1618 1.7s
+[83/96] full             N3   t2 PASS                  tools= 1 tok=  5195 4.6s
+[84/96] full             N4   t2 PASS                  tools= 8 tok=  6232 6.7s
+[85/96] naive            N7   t2 PASS                  tools= 2 tok=  5560 63.5s
+[86/96] full             N5   t2 FAIL wrong_answer     tools=10 tok= 18740 12.7s
+[87/96] full             N7   t2 PASS                  tools= 1 tok=  3521 2.3s
+[88/96] full             N8   t2 PASS                  tools= 2 tok=  5713 2.8s
+[89/96] full             N9   t2 PASS                  tools= 2 tok=  4218 3.9s
+[90/96] naive            N10  t2 PASS                  tools= 3 tok=  3654 62.8s
+[91/96] full             N11  t2 FAIL wrong_answer     tools= 1 tok=  3197 2.2s
+[92/96] full             N10  t2 PASS                  tools= 3 tok=  8662 5.7s
+[93/96] full             M2   t2 PASS                  tools= 1 tok=  3347 62.5s
+[94/96] full             N1   t2 PASS                  tools= 1 tok=  3118 61.9s
+[95/96] full             N6   t2 PASS                  tools= 3 tok=  8188 65.3s
+[96/96] naive            M4   t2 FAIL wrong_answer     tools=16 tok= 61149 312.3s
+| Metric | naive | full |
+|---|---|---|
+| Success, simple queries (%) | 61.1 | 94.4 |
+| Success, complex queries (%) | 86.7 | 96.7 |
+| Success, overall (%) | 77.1 | 95.8 |
+| Success, 5 midterm queries (%) | 66.7 | 100.0 |
+| Success, 11 new queries (%) | 81.8 | 93.9 |
+| Avg tool calls / query | 5.4 | 3.65 |
+| Avg LLM calls / query | 3.0 | 2.67 |
+| Avg tokens / query | 15218 | 6626 |
+|   of which prompt | 13031 | 5923 |
+|   of which completion (incl. reasoning) | 2187 | 703 |
+| Largest single prompt (tokens) | 29566 | 5573 |
+| Avg wall time / query (s) | 36.7 | 22.3 |
+
+**Failure rate by category (% of all runs)**
+
+| Metric | naive | full |
+|---|---|---|
+| bad_arguments | 10.4 | 0 |
+| crash | 6.2 | 0 |
+| no_answer | 4.2 | 0 |
+| wrong_answer | 2.1 | 4.2 |
+
+**Passes per query (passed/trials)**
+
+| Query | naive | full |
+|---|---|---|
+| M1 (simple) | 3/3 | 3/3 |
+| M2 (simple) | 0/3 | 3/3 |
+| M3 (complex) | 3/3 | 3/3 |
+| M4 (complex) | 2/3 | 3/3 |
+| M5 (complex) | 2/3 | 3/3 |
+| N1 (simple) | 3/3 | 3/3 |
+| N2 (simple) | 3/3 | 3/3 |
+| N3 (simple) | 2/3 | 3/3 |
+| N4 (complex) | 3/3 | 3/3 |
+| N5 (complex) | 1/3 | 2/3 |
+| N6 (complex) | 3/3 | 3/3 |
+| N7 (complex) | 3/3 | 3/3 |
+| N8 (complex) | 3/3 | 3/3 |
+| N9 (complex) | 3/3 | 3/3 |
+| N10 (complex) | 3/3 | 3/3 |
+| N11 (simple) | 0/3 | 2/3 |
+
+**Average tokens per query**
+
+| Query | naive | full |
+|---|---|---|
+| M1 | 2100 | 3100 |
+| M2 | 2295 | 3320 |
+| M3 | 15975 | 6592 |
+| M4 | 56506 | 9701 |
+| M5 | 12475 | 14840 |
+| N1 | 2073 | 3157 |
+| N2 | 1188 | 1617 |
+| N3 | 7164 | 5155 |
+| N4 | 25106 | 6211 |
+| N5 | 83459 | 19319 |
+| N6 | 7654 | 7468 |
+| N7 | 5530 | 3569 |
+| N8 | 9710 | 5731 |
+| N9 | 5169 | 4265 |
+| N10 | 3653 | 8632 |
+| N11 | 3435 | 3337 |
+

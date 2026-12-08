@@ -1,0 +1,113 @@
+backend=orion model=Mango 1.5-9B
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 7519.42it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1/48] full             M1   t0 PASS                  tools= 1 tok=  3086 1.9s
+[2/48] full             M3   t0 PASS                  tools= 3 tok=  8313 6.3s
+[3/48] full             M4   t0 PASS                  tools= 8 tok=  6380 8.5s
+[4/48] full             M5   t0 PASS                  tools=11 tok= 15536 16.0s
+[5/48] full             N2   t0 PASS                  tools= 0 tok=  1602 1.8s
+[6/48] full             N3   t0 PASS                  tools= 1 tok=  3583 3.0s
+[7/48] full             N4   t0 PASS                  tools= 8 tok=  6261 7.7s
+[8/48] full             N5   t0 PASS                  tools= 9 tok= 14062 10.0s
+[9/48] full             N6   t0 PASS                  tools= 5 tok= 13075 8.0s
+[10/48] full             N7   t0 PASS                  tools= 1 tok=  3565 3.1s
+[11/48] full             N8   t0 PASS                  tools= 2 tok=  5718 3.1s
+[12/48] full             M2   t0 PASS                  tools= 1 tok=  3261 62.4s
+[13/48] full             N9   t0 PASS                  tools= 2 tok=  6053 4.4s
+[14/48] full             N10  t0 PASS                  tools= 3 tok=  6082 3.4s
+[15/48] full             M1   t1 PASS                  tools= 1 tok=  3101 1.8s
+[16/48] full             N11  t0 PASS                  tools= 2 tok=  5263 4.9s
+[17/48] full             M3   t1 PASS                  tools= 3 tok=  5775 4.2s
+[18/48] full             N1   t0 PASS                  tools= 1 tok=  3141 62.1s
+[19/48] full             M4   t1 PASS                  tools= 8 tok=  6064 6.6s
+[20/48] full             N1   t1 PASS                  tools= 1 tok=  3101 2.1s
+[21/48] full             N2   t1 PASS                  tools= 0 tok=  1602 1.9s
+[22/48] full             M5   t1 PASS                  tools= 4 tok= 12427 11.4s
+[23/48] full             N3   t1 PASS                  tools= 0 tok=  3451 4.7s
+[24/48] full             N4   t1 PASS                  tools= 8 tok=  6369 8.5s
+[25/48] full             N6   t1 PASS                  tools= 5 tok= 13075 7.9s
+[26/48] full             N7   t1 PASS                  tools= 1 tok=  3565 3.1s
+[27/48] full             N8   t1 PASS                  tools= 2 tok=  5718 3.2s
+[28/48] full             N9   t1 PASS                  tools= 2 tok=  4328 5.3s
+[29/48] full             N10  t1 PASS                  tools= 3 tok=  6036 2.8s
+[30/48] full             N11  t1 PASS                  tools= 1 tok=  3358 2.7s
+[31/48] full             M1   t2 PASS                  tools= 1 tok=  3085 1.6s
+[32/48] full             M2   t2 PASS                  tools= 1 tok=  3259 2.0s
+[33/48] full             M3   t2 PASS                  tools= 3 tok=  8340 6.3s
+[34/48] full             M2   t1 PASS                  tools= 1 tok=  3259 62.1s
+[35/48] full             M4   t2 PASS                  tools= 8 tok=  6081 6.9s
+[36/48] full             M5   t2 PASS                  tools=11 tok= 15071 11.8s
+[37/48] full             N2   t2 PASS                  tools= 0 tok=  1602 1.9s
+[38/48] full             N3   t2 PASS                  tools= 1 tok=  3583 3.1s
+[39/48] full             N4   t2 PASS                  tools= 8 tok=  6373 8.7s
+[40/48] full             N5   t1 PASS                  tools= 9 tok= 14287 71.7s
+[41/48] full             N5   t2 PASS                  tools= 9 tok= 14301 11.7s
+[42/48] full             N7   t2 PASS                  tools= 1 tok=  3565 3.0s
+[43/48] full             N8   t2 PASS                  tools= 2 tok=  5718 3.2s
+[44/48] full             N9   t2 PASS                  tools= 2 tok=  4328 5.4s
+[45/48] full             N10  t2 PASS                  tools= 3 tok=  6036 2.9s
+[46/48] full             N11  t2 PASS                  tools= 1 tok=  3358 2.7s
+[47/48] full             N1   t2 PASS                  tools= 1 tok=  3141 62.2s
+[48/48] full             N6   t2 PASS                  tools= 5 tok= 13075 68.4s
+| Metric | full |
+|---|---|
+| Success, simple queries (%) | 100.0 |
+| Success, complex queries (%) | 100.0 |
+| Success, overall (%) | 100.0 |
+| Success, 5 midterm queries (%) | 100.0 |
+| Success, 11 new queries (%) | 100.0 |
+| Avg tool calls / query | 3.42 |
+| Avg LLM calls / query | 2.67 |
+| Avg tokens / query | 6279 |
+|   of which prompt | 5599 |
+|   of which completion (incl. reasoning) | 681 |
+| Largest single prompt (tokens) | 5568 |
+| Avg wall time / query (s) | 12.7 |
+
+**Failure rate by category (% of all runs)**
+
+| Metric | full |
+|---|---|
+
+**Passes per query (passed/trials)**
+
+| Query | full |
+|---|---|
+| M1 (simple) | 3/3 |
+| M2 (simple) | 3/3 |
+| M3 (complex) | 3/3 |
+| M4 (complex) | 3/3 |
+| M5 (complex) | 3/3 |
+| N1 (simple) | 3/3 |
+| N2 (simple) | 3/3 |
+| N3 (simple) | 3/3 |
+| N4 (complex) | 3/3 |
+| N5 (complex) | 3/3 |
+| N6 (complex) | 3/3 |
+| N7 (complex) | 3/3 |
+| N8 (complex) | 3/3 |
+| N9 (complex) | 3/3 |
+| N10 (complex) | 3/3 |
+| N11 (simple) | 3/3 |
+
+**Average tokens per query**
+
+| Query | full |
+|---|---|
+| M1 | 3091 |
+| M2 | 3260 |
+| M3 | 7476 |
+| M4 | 6175 |
+| M5 | 14345 |
+| N1 | 3128 |
+| N2 | 1602 |
+| N3 | 3539 |
+| N4 | 6334 |
+| N5 | 14217 |
+| N6 | 13075 |
+| N7 | 3565 |
+| N8 | 5718 |
+| N9 | 4903 |
+| N10 | 6051 |
+| N11 | 3993 |
+
