@@ -1,5 +1,7 @@
 # US Stock Research Agent
 
+**Report (PDF): [stock_agent_final/REPORT.pdf](stock_agent_final/REPORT.pdf)**
+
 A tool-calling stock research agent on Mango 1.5-9B (Orion API), in two stages.
 
 | Folder | What |

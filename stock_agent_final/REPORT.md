@@ -1,5 +1,7 @@
 # US Stock Research Agent: Final Report (before/after)
 
+**GitHub:** [https://github.com/TetraHikari/stock-agent-final](https://github.com/TetraHikari/stock-agent-final)
+
 **Same problem, same data, same five test queries as the midterm**, with harness, loop and context
 engineering layered on top of the midterm agent. Model: **Mango 1.5-9B via the Orion API** for every
 run in this report (the midterm runs used the same weights on a self-hosted 16k endpoint).
