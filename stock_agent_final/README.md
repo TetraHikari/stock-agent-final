@@ -20,7 +20,7 @@ Same data, same 5 midterm queries, Mango 1.5-9B via Orion.
 | `final_agent.ipynb` | runs everything end to end |
 
 ```bash
-source ../.venv/bin/activate          # or: pip install openai sentence-transformers pandas numpy python-dotenv jupyter
+source ../.venv/bin/activate          # or: pip install -r ../requirements.txt
 python demo.py                        # :naive :full :compare :16k :262k :quit
 python demo.py --compare --context-limit 16384 "Rank all eight stocks by their Q3 2025 return (July 1 close to September 30 close), from best to worst, with the percentage for each."
 ```

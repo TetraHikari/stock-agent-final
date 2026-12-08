@@ -13,7 +13,7 @@ The final code reads the dataset from `stock_agent/data/`, so keep both folders 
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install openai sentence-transformers pandas numpy python-dotenv jupyter
+pip install -r requirements.txt
 cp .env.example .env          # then put your ORION_API_KEY in .env
 cd stock_agent_final
 python demo.py                # interactive demo
