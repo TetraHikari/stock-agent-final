@@ -5,24 +5,26 @@ Same data, same 5 midterm queries, Mango 1.5-9B via Orion.
 
 **Read `REPORT.md`** for the architecture, before/after metrics, traces, cost analysis and lessons.
 
-| Path | What |
-|---|---|
-| `agent/naive.py` | midterm agent, unchanged (baseline) |
-| `agent/tools.py` | tools: the 4 midterm tools + `get_return`, `screen_stocks` |
-| `agent/harness.py` | validation/repair, error recovery, guardrails, output validation |
-| `agent/state.py` | `AgentState` (working memory, to-dos, token counts) |
-| `agent/context.py` | system prompt, dynamic tool selection, result formatting, compaction |
-| `agent/loop.py` | control loop, stop conditions, verifier; `Config` flags + `CONFIGS` layers |
-| `agent/queries.py` | 16 test queries + 6 held-out, ground truth and checks |
-| `evaluate.py` | batch evaluation → `results/` |
-| `regrade.py` | re-grade saved runs after a grader change (no model calls) |
-| `demo.py` | live demo CLI |
-| `final_agent.ipynb` | runs everything end to end |
+Everything is in **`final.ipynb`**. Part 0 of the notebook holds the agent's code, one cell per module
+(each cell starts with `%%module agent.<name>`, so the rest of the notebook imports it like a package):
 
-```bash
-source ../.venv/bin/activate          # or: pip install -r ../requirements.txt
-python demo.py                        # :naive :full :compare :16k :262k :quit
-python demo.py --compare --context-limit 16384 "Rank all eight stocks by their Q3 2025 return (July 1 close to September 30 close), from best to worst, with the percentage for each."
+| Cell | What |
+|---|---|
+| `agent.make_data` / `agent.data` | the seeded synthetic dataset, built in memory |
+| `agent.naive` | midterm agent, unchanged (baseline) |
+| `agent.tools` | tools: the 4 midterm tools + `get_return`, `screen_stocks` |
+| `agent.harness` | validation/repair, error recovery, guardrails, output validation |
+| `agent.state` | `AgentState` (working memory, to-dos, token counts) |
+| `agent.context` | system prompt, dynamic tool selection, result formatting, compaction |
+| `agent.loop` | control loop, stop conditions, verifier; `Config` flags + `CONFIGS` layers |
+| `agent.llm` | Orion / HF client with retries, simulated 16k context limit |
+| `agent.queries` | 16 test queries + 6 held-out, ground truth and checks |
+| `agent.evaluate` | `evaluate()` batch evaluation → `results/`, `regrade()` re-grades saved runs (no model calls) |
+| `agent.demo` | `demo()` live demo (`:naive :full :compare :16k :262k :quit`) |
+
+```python
+from agent.demo import demo
+demo("Rank all eight stocks by their Q3 2025 return (July 1 close to September 30 close).", compare=True, context_limit=16384)
 ```
 
-Needs `ORION_API_KEY` in `agentic_ai/.env`.
+Needs `ORION_API_KEY` in a `.env` file (the notebook looks in its folder and the folders above it).

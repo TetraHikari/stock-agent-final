@@ -7,6 +7,7 @@ It answers questions about 8 US stocks and is meant to work on easy queries and 
 
 | File | What it is |
 |---|---|
+| `midterm_all_in_one.ipynb` | **Everything in one notebook**: the original notebook below, the dataset generator and the endpoint smoke test, with no data files needed |
 | `stock_agent.ipynb` | **The submission.** Problem description, agent, 5-query failure log, summary of failures |
 | `data/` | Synthetic but consistent data: `prices.csv` (8 tickers, 2025-07-01 to 2025-10-31), `companies.json`, `news.json`, and `make_data.py` that generated them (seeded) |
 | `test_hf_endpoint.ipynb` | Smoke test for the self-hosted model endpoint (connection, chat, tool calling, latency) |
